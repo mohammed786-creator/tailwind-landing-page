@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <nav class="flex justify-between items-center px-8 py-4 bg-white shadow-lg">
+        <h1 class="text-2xl font-bold text-blue-600">RafeeqDev</h1>
+        <div class="hidden md:flex gap-6">
+            <a href="#" class="hover:text-blue-500 transition">Home</a>
+            <a href="#" class="hover:text-blue-500 transition">Features</a>
+            <a href="#" class="hover:text-blue-500 transition">Pricing</a>
+            <a href="#" class="hover:text-blue-500 transition">Contact</a>
+        </div>
+        <button class="bg-blue-500 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">Get Started</button>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center items-center text-center bg-gradient-to-r from-blue-500 to-purple-600 text-white">
+        <h1 class="text-6xl font-extrabold mb-4">Build Amazing Products</h1>
+        <p class="text-xl mb-8">Modern, Fast and Responsive Websites with Tailwind CSS</p>
+        <div class="flex gap-4">
+            <button class="bg-white text-blue-600 px-6 py-3 rounded-lg shadow-xl hover:scale-105 transition duration-300">Get Started</button>
+            <button class="border border-white px-6 py-3 rounded-lg hover:bg-white hover:text-blue-600 transition duration-300">Learn More</button>
+        </div>
+    </section>
+
+    <section class="py-20">
+        <h2 class="text-4xl font-bold text-center mb-10">Features</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="p-6 rounded-xl shadow-lg">
+                <h3 class="text-xl font-bold mb-2">Fast</h3>
+                <p>Lighting fast perfomance</p>
+            </div>
+            <div class="p-6 rounded-xl shadow-lg">
+                <h3 class="text-xl font-bold mb-2">Responsive</h3>
+                <p>Works on all devices</p>
+            </div>
+            <div class="p-6 rounded-xl shadow-lg">
+                <h3 class="text-xl font-bold mb-2">Secure</h3>
+                <p>Safe and Reliable</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="bg-white p-6 rounded-xl shadow-xl ring-2 ring-blue-500 scale-105">
+        <h3 class="text-2xl font-bold">Pro Plan</h3>
+        <p class="text-4xl font-bold my-4">$499</p>
+        <button class="bg-blue-500 text-white px-6 py-2 rounded-lg hover:translate-y-2 transition duration-300">Buy Now</button>
+    </div>
+
+    <section class="py-20 bg-gray-100">
+        <h2 class="text-4xl font-bold text-center mb-10">Pricing</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-xl shadow-xl">
+                <h3 class="text-2xl font-bold">Basic</h3>
+                <p class="text-4xl font-bold my-4">$199</p>
+                <button class="bg-blue-500 text-white px-6 py-2 rounded-lg hover:translate-y-2 transition duration-300">Choose Plan</button>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-xl ring-2 ring-blue-500 scale-105">
+                <h3 class="text-2xl font-bold">Pro</h3>
+                <p class="text-4xl font-bold my-4">$499</p>
+                <button class="bg-blue-500 text-white px-6 py-2 rounded-lg hover:translate-y-2 transition duration-300">Choose Plan</button>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-xl">
+                <h3 class="text-2xl font-bold">Premium</h3>
+                <p class="text-4xl font-bold my-4">$999</p>
+                <button class="bg-blue-500 text-white px-6 py-2 rounded-lg hover:translate-y-2 transition duration-300">Choose Plan</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-100">
+        <h2 class="text-4xl font-bold text-center mb-10">What Our customers Say</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class=" bg-white p-6 rounded-xl shadow-lg">
+                <p class="mb-4">Amazing Product and great support.</p>
+                <h3 class="font-bold">Ahmed</h3>
+            </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-lg"> 
+            <p class="mb-4">Easy to use and very fast.</p>
+            <h3 class="font-bold">Rafeeq</h3>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-lg">
+            <p class="mb-4">Best service I've used.</p>
+            <h3 class="font-bold">Khan</h3>
+        </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="text-center">
+            <h3 class="text-2xl font-bold mb-2">RafeeqDev</h3>
+            <p class="text-gray-400">Building Modern Web Experiences</p>
+            <p class="mt-4">@ 2026 All Rights Reserved</p>
+        </div>
+    </footer>
+</body>
+</html>
